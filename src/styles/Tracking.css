@@ -1,0 +1,23 @@
+/* Order tracking styles */
+.progress-line {
+  position: absolute;
+  top: 1.5rem;
+  left: 2rem;
+  right: 2rem;
+  height: 4px;
+  background: #e2e8f0;
+  z-index: 0;
+}
+
+.dark .progress-line {
+  background: #1d2b24;
+}
+
+.progress-line-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: #16a34a;
+  transition: width 1s ease-in-out;
+}

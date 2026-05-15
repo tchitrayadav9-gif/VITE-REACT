@@ -1,0 +1,33 @@
+/* Checkout specific styles */
+.checkout-step {
+  transition: all 0.3s ease;
+}
+
+.checkout-step.active {
+  border-color: #16a34a;
+  box-shadow: 0 4px 6px -1px rgba(22, 163, 74, 0.1);
+}
+
+.payment-method-card {
+  transition: all 0.2s ease;
+}
+
+.payment-method-card:hover {
+  border-color: #22c55e;
+  background-color: #f0fdf4;
+}
+
+.dark .payment-method-card:hover {
+  background-color: #0b1410;
+  border-color: #22c55e;
+}
+
+.payment-method-card.selected {
+  border-color: #16a34a;
+  background-color: #dcfce7;
+}
+
+.dark .payment-method-card.selected {
+  border-color: #16a34a;
+  background-color: #14532d;
+}
